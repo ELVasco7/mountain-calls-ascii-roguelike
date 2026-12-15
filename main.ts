@@ -12,9 +12,9 @@
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
-// When the Mountain Calls entrypoint: hands in the ASCII roguelike under game/ plus screenshots.
-const ENTRY_TITLE = 'When the Mountain Calls';
-console.log(`Packing ${ENTRY_TITLE} for the make.fun ASCII roguelike bounty...`);
+// When the Mountain Calls: Zombie Pass entrypoint — hands in the snowy-pass survival shooter under game/ plus screenshots.
+const ENTRY_TITLE = 'When the Mountain Calls: Zombie Pass';
+console.log(`Packing ${ENTRY_TITLE} for the make.fun When the Mountain Calls bounty...`);
 
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
